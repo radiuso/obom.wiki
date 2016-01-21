@@ -6,7 +6,7 @@ Permettre de faciliter la prise de décision pour savoir OU EST-CE QU'ON BOUFFE 
 
 MEAN Stack (http://mean.io/#!/)
 
-## Base de données
+### Base de données
 
 Mongodb
 
@@ -20,4 +20,5 @@ Mongoose (http://mongoosejs.com/)
 ### Client
 
 Angular 1 styleguide : https://github.com/johnpapa/angular-styleguide
+
 Angular Material
