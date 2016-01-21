@@ -26,4 +26,4 @@ Angular Material
 
 # Outils
 
-Atom (https://atom.io/) (voir [atompackage](atompackage))
+Atom (https://atom.io/) (voir [Atom Package](Atom-Package))
