@@ -22,3 +22,8 @@ Mongoose (http://mongoosejs.com/)
 Angular 1 styleguide : https://github.com/johnpapa/angular-styleguide
 
 Angular Material
+
+
+# Outils
+
+Atom (https://atom.io/) (voir [atompackage](atompackage))
